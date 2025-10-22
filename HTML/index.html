@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de Fares Abidi</title>
+
+  <!-- Icône  (favicon) -->
+  <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/128/18118/18118756.png">
+
+  <!-- Police Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Lien vers CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">Fares<span>Dev</span></div>
+      <ul class="nav-list">
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#work">Travaux</a></li>
+        <li><a href="#resume">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Section Hero avec Carousel ===== -->
+  <section id="home" class="hero-section">
+    <div class="carousel">
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80" alt="Développeur au travail">
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1600&q=80" alt="Écran de code moderne">
+      </div>
+      <div class="slide">
+        <img src=" https://picsum.photos/id/1015/1600/900" alt="Image 1">
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <h1>Salut, je suis <span>Fares Abidi</span></h1>
+      <p>Développeur web créatif et passionné — je construis des expériences numériques élégantes.</p>
+      <a href="#contact" class="btn">Me contacter</a>
+    </div>
+  </section>
+
+  <!-- ===== À propos ===== -->
+  <section id="about" class="section about-section">
+    <h2>À propos de moi</h2>
+    <p>Étudiant en développement web, je combine logique et créativité pour créer des projets modernes et accessibles.  
+      J’aime apprendre de nouvelles technologies et concevoir des interfaces intuitives.</p>
+
+    <h3>Compétences principales :</h3>
+    <ul class="skills-list">
+      <li>HTML / CSS</li>
+      <li>JavaScript</li>
+      <li>Git / GitHub</li>
+      <li>PHP & MySQL</li>
+    </ul>
+  </section>
+
+  <!-- ===== Travaux ===== -->
+  <section id="work" class="section work-section">
+    <h2>Mes Projets</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>🍲 Site de Recettes</h3>
+        <p>Un site web interactif pour partager et noter des recettes tunisiennes.</p>
+        <a href="#" class="btn-small">Voir</a>
+      </div>
+      <div class="project-card">
+        <h3>💼 Mon Portfolio</h3>
+        <p>Un site personnel présentant mes réalisations et compétences techniques.</p>
+        <a href="#" class="btn-small">Voir</a>
+      </div>
+      <div class="project-card">
+        <h3>🎬 Application Vidéo</h3>
+        <p>Une app web permettant de lire et trier des vidéos éducatives.</p>
+        <a href="#" class="btn-small">Voir</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CV ===== -->
+  <section id="resume" class="section resume-section">
+    <h2>Mon Parcours</h2>
+    <ol class="timeline">
+      <li><strong>2022 :</strong> Diplômé en génie électrique</li>
+      <li><strong>2023 :</strong> Formation en développement web</li>
+      <li><strong>2024 :</strong> Stage en entreprise</li>
+      <li><strong>2025 :</strong> Création de projets personnels</li>
+    </ol>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section contact-section">
+    <h2>Contactez-moi</h2>
+    <form class="contact-form">
+      <input type="text" placeholder="Votre nom" required>
+      <input type="email" placeholder="Votre email" required>
+      <textarea rows="5" placeholder="Votre message..." required></textarea>
+      <button type="submit" class="btn">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>&copy; 2025 Fares Abidi — Tous droits réservés.</p>
+    <a href="#home" class="back-to-top">↑ Retour en haut</a>
+  </footer>
+
+</body>
+</html>
